@@ -1,0 +1,1475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fox Run</title>
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Fox Run">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<!-- Browser-tab icon: the Fox Run icon as a 64×64 PNG, stored inside this file so nothing extra is needed. -->
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAQAElEQVR4AdRbCXxU1bn/3ztL9g2SkIQAQRahWrdXZAuL2qIVF4obWggIRa0KKsWlFistVUTaShe1Ko+KllalImrrUvpsQFqp1B8IRcqiBLJCFrLNZPb7/t+5M5M7wyQZ/LXvtfM7557z7cv5zrlLQEcSv0mPz5lSvqrisUmrK7ZOXDXnMOcd5avmGOWPVxiEE47/13Ta66A/9G1OZfnqiscmPDZ3chKhoccETF0+1V6+avbNDLAqZKASMO4PhQxROsyAkQn+DMPglRSOGmdWmCCs8L+aTnuZtEffMMUIGffrWkgWq2riqoq5EgvpCdupCTCglT8+90ZfauknhqGto9IhIhkyDEbKmYwcIjDphIAIjH8v+hDDCD3vTx20b+Jjs6+HAVkH5W/kckoCxq+smB4KBn+hGRhhMBiRYEZBYcZmKDmBSVfwfwTdMEYylOcmrKq4SgVgucQkYMLK2dcAwddJz5bgOUKClRHUICO3gQwEu5MRRqjh35ieDSO0afwjN12qHA1fogkY+8iN5zDoF7miOkdFTjSSjnh8XsAb5U9Et/J/Hvo/Ub8OTXtlwiM3nacc5kVnx3WvXGfToP2GZZ5mdZZwbLBc9ET0r7vqMNLbEbtNpGIS8GtGCKkakIEQ8nQDuXoImdxPKTTGzJ9i70tdJzHd3WjiE+hL5I/EpPAJ+KkoG9BelJjBn0pA9UHnQvrwBSVEpCp7izBPuNjgeFugv9RFJvK3w4YH2z7DSF8HIbJa6Cka0I/KB9oNDHeEMNKpYQjnpQ4NhTZgAFNfagfKHMAIJ7vDQInNTM4Ez0ks6ahCi04Gmvq8/sX7zwP77OpDjjnirD5x1fwsDaHvi3L6ChU8KVaYtmGFSY6B62ypSOOKfkeSIJVAhiwthOEMpozBFtD/TCq3a5qSI1mNRKnRql8nMUvXMMXXikUMnjlCi92p+BS/JJc8Vn+s8sn6T4UPT10+L1UPej3XUGcBdRInqjiT8lWDCYsxgj3Sa2xO+IIh7KnvwrL2I5ga6kAJV9guHlOwL/l4+mj3Sdxw8ii2VXsoDYRSUiEVki5lJ5jT9C9ePwMBVZW5bd7L9JARmip+KiaDeKvyMNwXvUl3wmnTsWF/J3bXdeEbJ49gkKeTytiory95K32Uu1UF/85nbmyt8bCugDabAyncRoMcQLEtJEoZgzgnUwNWeRUHk6RGo3c65abqlC5TZRNmpixOF26BXTk6IMOGn+5qx67aLsxtYRK8TAIVJqtPgp/VehQS/AufuDEww66CDxl0NexfNs+MQdxStjBM9aftb9SfkHGeDsMoUkq4UmoMUTMnKoMy9gE7GfoQnnTN3AZDs+0I0llJwv4THpWEweEkcC2ojS1sJx4e3dWKWW0s+2NdkODJiSHZNjTZUmTKbvpFf5Gu89B0GqoqVDBCDes9PVgr0ul/UTTYiJIkRxuFS7nR2dBoT0Vxpp2uQCXhhzvbYSahCud1NWOCqxFXtNVCVnhey6e4vvUYLm+vxVh3E8a4mjCr7Ri2Mfhn9phVI4rKcmzUKwkIB8+NK3hJHo8YDKQ5O7fG5/UfoVCRbsDIEaVKCe2okQg19gKD9/NBjFwcITtauU8HZ8qZLRAwKMsGB7WnGEFcy8Av72jAOCbibE87hvtcOMfThgnuZlzZXo+rO+p4IwXS7EARt5GpAShOt+Gkzo1PhEFfJH41hmHeUVUSNBL68jchHchhMTGfUuY0oJhEeRJwCYNn5ZNb5IFGPQWlDPprw9LwxNRcrJych7PyUwBNQ7K/cSVpWHNRPzxanoMZw1KR6dTRaE+RXNMIG30UXcw9ATbCabxlFkneOU/Gf1NemEXegH56e4ZCTE42VzZLpc6ERWm7bkMKD6hZozNQEt4K+Jy/YbkOzBqVAUldq2ZXWmKCI8YK59BuFp87iGayGBwnVjpB9ASrMKLEcH31BcuDTYxSyn2RpY3TWG2R761rGsNnH+1t73aedkQmkX+FDj0pvnh5PUYZk9cXnMPVd9AxxWfhzwgFRPc/vecGTb3x9uJhO8+BXC6nwtMLNVr86wmmSLiMrcwsc+rrzmgY1rgCBdz7SpkYESYZiW+3maVKMNoaXQHc+nYDHvzIgMyjBMvkUIsXc96sxyMfA25/yEIxp53Um8ieUHmAyxD1s4BngQSktnUS8YheXTFTjQAc0BucydW3h4MGgxb+yNgQvV8rrLpsqXLj4Ek/bliyAjJXyLjLm4ddaAmm4OIF9+MDPkDFkVHHw1Xh4uxF7FpHPoyqt0zhTyYe4ZOEUQfTRSgqFDYWD2fwxCUbS8bkp6ACZdydkoPU86bB3r/UxPGal6bU4+5bb4Y8JRJ1SuuXZoPb7cKDS+7E4BzzlidMjpIRwOhyHHBmJrQnPGI3fsxkFuL97g3WY4iMq0c4FEIWSyycG9O24lcuoENz4JBhQ9G9r6D/TSugZ+RicmkabhydietGZWHiwDSTMe56xfAMXMV+2/nZGJHnVAnMn/9jDFi8Hh92eRGAmURl12KvJ1iqVEyoOBQ/L0T0BKs1VWVPPmHi2YtEcCY5uQNg0kWjuTBW+MVjVQicrEfaOZeg8PZnkV00GLecn4fbL8hFqsMMhJIxLT/Njnsu7IcbRufAUToKhd98Bqkjx8H12S680drRqz1JgtW+wHYe0CmyTfuIR7FQQI98wwMB8awn2CkSZOiJLvLtdPdve7aRC5CtMIBJkKAUoo9L6pnjUXjLk9Az8xTnO3/fgYCm82mVkQimD//EvrCJf+kqK6acwIK30q2wLoCsfF+jnZzJ8K3btR2ukw2iTgVTMH8N9Oz+Cu7pYh9wBvIrHoPmNLdJY81BvHFgN302g0jGruiO8Nm05OV0WhFZDhRi4yQhLK+fihCuhMgtiBtBoSOwy+PC6jefI9q8penp2eh33TLFk+giQfe/8XsA3yWEHvR78IM31yIQ9AvILk5RXdiuzIgkZOITwVwrhkE6GyfCzoEAGycxsPDCuueFmgi2azQVLkOVaSpTIwXUaIEP1h7Ba9vfIMVsqSPGIrP8ehOIu+ZOXwRH0bAodu0fNqCxtYnG2JK0F2+fX+EozBaRDz/HKD5assanK0CQZGaMZjISwCwV7nAqFWUJ6KLcKr/x/ddRubuSnGbLufSbsOWpTw8mglfn4LOQMXYGZ2y0/+KWX2Prx9sJ0A5hq754/b3Bke2ajLxZATQmVkVpT6OPFd0bPZHcs2+txytbNwkJmiMFuZfdjp38ZPbSJ23Y2+hF7vS7FM3gLfYnm5/G2zu3mHAS/ghjT/54gixHMvREt+J1AVSmxCjleoIDfdBFjhsTMlr1yVZ47q3neZoHUZs+BPdVNuKZ3e0cm+HOHgg/9/zjG9dgxycfctnZaCciH+zyQfvTbjRv/AsMjgKL/n7OFFw26AwsHjMFM4eNMiuTchH7Er/wReCIvkSwWQFS1uHgmTgYCWAftUYOOqWcjMnC7+2qxP1rH0a7qwHnnjUaqTxQJk4qx6Fje/GtZ5Zh9+E91MbgxUPOIvoHHT6CqnoXXH4DxzimfFZLKvDt8V9GxZyHMO4r83DtDffj6Vl3IcNuo7Sh6H5+oSYA0SOIRPFE6LoikiuGOQHcxQQQLV6qQRSoiWmzT3zNiRqs/v1/48LrJ2HNwxXIHzcIP/7dOvPAE0Vxei7wteMLRpdQot3P5wKx+9G2l2H43FF8zhnn4c4LLzFh6vFYt6ssJik9xWdWgPrEwhikjKzMUTgENxUF2Ekmo7paRloVVHgQJwU8kp4PJ5/MHu04iNWd7BxvOvAOztz/Hm6r2orVhAW/vOMwAvzjx7FU8yFoqL8LN3obMK7YiS8NcCLToeHMojQEy8xDtJPvDh3vv4Rg2wn4ju1DyNWGc8tnws6zRLaqK8AMgO5Z/CfYXRFRvMEvQgrgVzUZGUA0UzGw0AF3gEUveGpTfFF+oQvQbdTD1eril+LdWcX4RsFYvJpRigOOLEp2t73OHPwqawgWDBiLg+n56HSkIS/oxTyPWerZKTbcOyYbj1xWjMDkc2BL4fMo7afzO2P7lrWoXzkDJ55aiLoVX0XrG2vw5SEj0EEfwaT35V+EblaArKz4T+XintoWCWClnAw90ZXSMD2Xq8Gpak0MbF3OcCwp+C/MKJqEu/IvwPSSqXgg/3z8JmsoOvgqHQoEFe/V/mak82uzAnjp5MvQ2tQS+DhG9A8Nxm4NssG18w24Du2ErH4y/kmVij5dMRMSQBT1BnewtHqjR+SHBztxv+swnqzbgeLaWjgsX4v8ug2HndnCqnrQ64e7rhW+4+1YX/9nnBXoVPjIZa2zGPJdMOJfWcCNfCOARD8Xq66DBybrsLvcZXF7ic+sgMjK9zGK7mZ/qFt5Av5Ulucc73FkchXL4MGU6kO4Y/8HWNbyd8wLNOPynEyM75+Pq7LTsYD7fFnHfjhDQYRYtv8wzHeBSHAvOIpQbUuL2ksP+TGbMhF6/FgX0CCpiSQrmVE3mTTTCAPqCz7hDfIPH5Cc0r4RHinPmWC/4m+JfpUhA7L5jSOVAV488lzcvegnWDn3Qfzi60uwYt4y3Hn7E7i4eCCG8sOn8L6N7pemP9jz8LE9g1q5F6Eh1/BhsbcGuTC3ChL8/uZ3mHGQX8WRRDxmBUiZ0I4SomJV5j3AQSpvUo+FoDEysyk58hcEfZgabCMm0gwc5d3Klp2P/rOWQ3OkRghq1DNyUMCPHyMC5p7+0MhCKz+qNMOGd+z9lH4771AXMalLPdU9lr4oq4IDLZSVeW/+x9N1xSx5ZrbA4JKBm3xBdUeA/EJyYWcCvuZv4qS7+UlzBzV+4BgPcO93U7pnWkoGRhYUw84qCWg6tiCPa6xjdMCFm/zH8b2uKlwRaAE3QrdQgtnmQCaxGpLxH5Z4zQpQwROdYAzwkAr4ZWd106Vgqj1B+KMPRwa+EHLhTOuDCxMS4B9K6RVsuYUy9NgzcwdggKtd0d38Q0ghy32hvwFf4mGaFn63V8QeLrVc+beMbKhKJM/pjHoMMxNgwswk59QIn9sLP5/JFZ44NUKDj1mo7grwPOAy0+iMQOzqIwnHKWY2fvoe1noCG4x9mIsGgAciNCT9+1GwP11lxi3+KT+jcHjxonB3fGYFMBgoeV5oVpURp6IkwOD9bh81sFEByYjQXayAej53nt1Yj52fdaC2w6wUKL7TiIBKc7welGh+zswmts1Z79cV/nzsDabQOTZll2Mv8Yi2iP9iQ1eAwjJipt2EOaeyEAOULeDn11lDPdgwc6LczBalNARqGvHutmo8v8+FJVtbzSScXuww1D+zo01qjDQpgsg80VjHsr/LV4itwTSTTH8R5383DEQWxYjz36wAJSw8phOSGYrA7/HKQAIQ5DkQwXePIRS0WE99YFujVEFsBgLNNaaeHq7B1uM9UE5F1/K0/5k/F3O9JdgXciqGbn9i/TcMc3saPcRnkK6bmWGMwhTpVGtwHvT4OTObT20DGiBessLVogAAB4RJREFUMEKXQgiksfwEEe5dmenhWffgPcR3/W4wZmZ4OuGrPRiDE6CRgR7WUnCAfbuWiZe1fvhOsBDzugrxejCTbosv5IzxR3DsCm3AYNV62nkfDsMQXulRGHzAFkDKgnIqKAvs4/4nqFrA46M8mQgZFv6jxYVIG5aPgoJ06CN5O8uT2xGZ2JhdXpnczpNoeuEBGL4uBUcu8hbXuO4eaAEfizeCNcctWg5+phfhKfZngnlY507DDi8fdMhptS/cVtgKy+HtZQJCwSCdYIsEb/FfN5glJWQlEiG3PkM+LHAuTc6CEGFDhImQZGky8k9R1UMGYv/ZI3CilLe7sB6SkGLTcEVRCOdkG/B8sg3HfzoP7XyL69q3DW1vP0l4rnqdHZtnYHqRmVyRk+6nnhPeEA50+FDHgzZgVjNOsd+D/+Kft9Or+H1uPwQWvfHyMWcAuYSHg8H971PzyEXTNAS9Ji6qjE4KPQJTEPU8nHYHnZC+ty0Ize/HsXY/9jX78PGBT7Hj7fX48wsPY+e7v8aez2oUvqHTDz+fN/Z1Gmpff0z5T1gs8tjt57OEVb/VXgQfGcV+hB4MBCFVK7Df5ZEBVrogRE5nDF61kpywkcdgkYH3/vABKJzh7uWWEKFYfih+wYv8u/50fMuTjyVd+fjejg58/4P2mP6tI3bc4e6Pe/eHYvDC99BHbixyU5byO4Op9MX0Odae6V/EnthMRPd1dkHThAJI9fp9UgWizyIPtDEBRoMqC8Mkgr8gSz3ok9OcgKUFw4dihF95SHoEFqcIIgpzCwgc01lzQjdsthi0AKEwTuhywEKiIyECx+vviS7+++TQpqw0TdMgVXCKfMho0KmkgbFzMCD5MrinzI8TmukDNRjhzgEBlrSCo86FTD7CEXkrXWRiOvkUXUnFUBQg9hWdfIKwwon0J6L7+dzCgEQ82uVAlARY+aFpDawAbXeEWRhEQu75GifxXXwO+YNSKqTKIK5yGnY2hV9mh/bvj7FlQ3DluV9EcfEAEmPbPTOuwPqb5+K2y6fFEghNG3s+Niycj+cqZuMnN16HR2dejYeumI6lX7kE35w6GbMuHINLRo/C2SUlKMzKotux9iP+qydX6otpZPW7w9s67C8P9d2sAGwGfwYfCiRAoQUs5UNSTPPxHBBELu//k0YMx4JJE7Hq2pnYfMdteG/pEmy4ZQGemHU9vn35ZXhgyS3on58n7Kpf/OVyXHlROUYMKMS1V1+K8y44W+HlUjqoBHNmz8TQ/HycVVKMMWVlmDJyJL76xbMw878uwJzxY7Ho4qlYMeMqPFvxdWy+8zb85dv34Zc3V9DWpZh5wbkqMQFuXbVIojSu+5gAiU/QEq9m6C/pg8qCfyRyF5ghg5MgV1iUCFN8P/+MIfju167Ey7cuxFt3L1aBLyifCElEYXbsB0+RHTa8DM/88sfY8OqzeHHj05i78Ca0nGxHU0srTjS24LbFC/Dkuh/hZ2tXY+myu+D2BFBb34j6hiZFb2xuVfytbR3o6HTB5fbwDymxZ9OZRUWstnOx9NJpeHbubGx78F6sW/QNLJw2FdnpqeJGtBu8l8rZZvBWznA/PuzK26lXLq8MwJD/L2DySZlommYC4euogcX4+cIKvHDXrbhm/BgM6te9qmGWmCHIB4/q2uM4cPio6lXH6nCs5jhq6k6g/ngTjp9ogQTXfLINElx7hwTXpYIUuKW1XdElScIvSRF50XPw02P4x6GjOFrdcEoyxIlUhwNjhp+BxdOn4a2HlmL+JZMhOKFJ97nMbaAZxnJs3BjUBfnp85Wv88jbFeIBKLcMwUX67MkTsPG+RZhy9qgIqs9R13XYwyc6/kU/m02HrscuVLypnPR03HPVZXhp6R0YOqBAkSW+UCC4lzFvFoRKACesiuC8kJfPpNwGhFUrzsvFfTOnq/npXDRNQ3FRPs4cPkT1ssElGFw6AAOLC1BU2B+FBf1QwLMhmS78IifyomfksMEYNWIISksKYUsyycOKCnH3lZeaITBnfo9vsQnAfBcQ4MgL7+8J+EPL+QohoOp+lrKHtz0FfM6LnXeGDO7FrMwM5OZkoX+/HBT0z0UhE5BMF36RE3nR43DYP5cnHe4uHnMG7Cn2B2p+u6MyoiRSAQqu3fTBSluq41FDQUBTewcWPrUO1U3NYcx/5rBpx9/wg9++weCd36977cNV1ihiEiCE+k0ffkdLTRtvS3cet6c5sa+hAdc+8RSWvbwJe4+Zf7ISvn/33uXz4dUPP8L1a57GitferPfYHOPqXvvrw/F+n5IAYTi+6c876ppSSx2pznmOVMdRw2nDu/v3Y8G69bju57/Ak398D3ura2FYzguR+//unR4P3tmzDw/+9jVM++EarHrrD0er2prnj2hJG3z81e1/TeRfwgQoxsrKQNWGbeurNrxfpoUwRTO0VYx4W1Vj86fPv/9B5/y1z2Pqoz/EAo4/eP13eHH7B9h24CCqmuI+jipl/9xLG/fznpoa/H73Hjz1P3/CvS9txDU/fcp10cofffrdVzdv3fL3/Y94/IGJVRu2llX9avsvKyt5q+/Bhf8FAAD//2LpBygAAAAGSURBVAMABfeyMMEdAp8AAAAASUVORK5CYII=">
+<!--
+  ============================================================================
+  FOX RUN: a math maze game
+  ============================================================================
+  The whole game lives in this one file. It has four parts, in this order:
+
+    1. CSS    (inside <style>)   how everything looks: colors, sizes, animations
+    2. HTML   (the page)         the header, the empty board, the side panel,
+                                 and four pop-up windows (question, settings, level end, players)
+    3. SVG    (inside <defs>)    the pictures: fox, tent, rock, log, tree, bush, paw, star
+    4. JS     (inside <script>)  the game logic: builds levels, makes problems,
+                                 checks answers, moves the fox, saves each player's progress
+
+  The big idea: all the game's information is kept in one JavaScript object
+  called `state`. Code never edits the board on screen directly. It changes
+  `state`, then calls render(), which redraws the board to match.
+
+  STANDALONE COPY
+  This file runs on its own: double-click it to open it in any web browser
+  (Chrome, Edge, Firefox or Safari). No Claude account is needed, and it works
+  without internet (the fonts fall back to similar built-in ones when offline).
+  Progress is saved in that browser on that computer, so keep the file in one
+  place and open it with the same browser each time.
+
+  HOW TO FIND THE SPOTS TO EDIT
+  Search this file for "TO CHANGE". Each one marks a place where a small edit
+  changes how the game looks or plays, with a note on what to edit.
+  ============================================================================
+-->
+
+<!-- Fonts from Google Fonts: "Baloo 2" for headings, "Nunito" for everything else.
+     TO CHANGE the fonts: pick new ones at fonts.google.com, replace this link,
+     then update --display and --body in the CSS below. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800&display=swap">
+
+<style>
+/* ==========================================================================
+   PART 1: CSS (how things look)
+   ========================================================================== */
+
+/* ---------- 1a. Color and font variables ----------
+   Every color in the game comes from one of these variables ("custom properties").
+   Elsewhere the CSS says var(--fox) instead of a color code, so changing a color
+   here changes it everywhere at once.
+
+   TO CHANGE a color: edit its value below (light mode), and ALSO in the two
+   dark-mode blocks underneath, which repeat the same names with darker colors. */
+:root {
+  --bg: #E7EEE2;        /* page background */
+  --panel: #F7FAF3;     /* side panel, stat boxes, pop-up cards */
+  --ink: #1D2A21;       /* main text color */
+  --muted: #586A5C;     /* softer text (hints, notes) */
+  --line: #C5D3BF;      /* borders, and the gaps between grid squares */
+  --grass: #CFE0BF;     /* grid squares (checkerboard color 1) */
+  --grass-2: #C3D8B1;   /* grid squares (checkerboard color 2) */
+  --trail: #EADBB8;     /* squares the fox has already walked on */
+  --trail-ink: #B79A63; /* paw prints on walked squares */
+  --near: #F3A65C;      /* glowing squares the fox can step to */
+  --fox: #E3702A;       /* fox orange: main highlight color */
+  --pine: #2E6A4C;      /* green buttons */
+  --pine-ink: #FFFFFF;  /* text on green buttons */
+  --good: #2F8A55;      /* "Correct!" message */
+  --bad: #B8432F;       /* "Not quite" message and warnings */
+  --shadow: 0 1px 0 rgba(29,42,33,.06), 0 8px 24px -12px rgba(29,42,33,.35);
+  --display: "Baloo 2", "Trebuchet MS", system-ui, sans-serif; /* heading font */
+  --body: "Nunito", "Segoe UI", system-ui, sans-serif;         /* text font */
+}
+/* Dark mode, used automatically when the device is set to dark mode... */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111915; --panel: #19241E; --ink: #E5ECE3; --muted: #9AAE9F; --line: #2C3D33;
+    --grass: #22362A; --grass-2: #1D2F24; --trail: #3E3626; --trail-ink: #9C8455; --near: #F0974A;
+    --fox: #F08139; --pine: #7CC39E; --pine-ink: #0E1A13; --good: #6BCB8F; --bad: #F08470;
+    --shadow: 0 1px 0 rgba(0,0,0,.3), 0 10px 28px -12px rgba(0,0,0,.7);
+    color-scheme: dark;
+  }
+}
+/* ...and when the viewer picks dark mode by hand. Keep these values the same as the block above. */
+:root[data-theme="dark"] {
+  --bg: #111915; --panel: #19241E; --ink: #E5ECE3; --muted: #9AAE9F; --line: #2C3D33;
+  --grass: #22362A; --grass-2: #1D2F24; --trail: #3E3626; --trail-ink: #9C8455; --near: #F0974A;
+  --fox: #F08139; --pine: #7CC39E; --pine-ink: #0E1A13; --good: #6BCB8F; --bad: #F08470;
+  --shadow: 0 1px 0 rgba(0,0,0,.3), 0 10px 28px -12px rgba(0,0,0,.7);
+  color-scheme: dark;
+}
+
+/* ---------- 1b. Page basics ---------- */
+* { box-sizing: border-box; }
+html, body { margin: 0; }               /* widths include padding and borders (easier math) */
+[hidden] { display: none !important; }      /* anything with the "hidden" attribute disappears. The script shows pop-ups by removing it */
+body {
+  background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.5;
+  /* side padding: at least 16px, more on phones with rounded corners or notches */
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 16px 32px;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+/* orange outline around whatever has keyboard focus (when using Tab or the arrow keys) */
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--fox); outline-offset: 2px; }
+.app { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; } /* centers everything, never wider than 1040px */
+
+/* ---------- 1c. Header: title, stat boxes, buttons ---------- */
+.top { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; }
+.brand { display: flex; align-items: center; gap: 10px; margin-right: auto; } /* margin-right:auto pushes the stats to the right */
+.brand svg { width: 44px; height: 44px; }
+h1 { font-family: var(--display); font-weight: 800; font-size: 2.1rem; line-height: 1; margin: 0; letter-spacing: -.01em; }
+h1 span { color: var(--fox); }  /* makes the word "Run" orange */
+.stats { display: flex; gap: 6px; flex-wrap: wrap; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 4px 12px; display: flex; flex-direction: column; align-items: center; min-width: 64px; }
+.stat .lbl { font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); font-weight: 700; }
+.stat .val { font-family: var(--display); font-weight: 700; font-size: 1.25rem; line-height: 1.1; font-variant-numeric: tabular-nums; }
+/* Buttons: .btn is green; add "ghost" for an outlined button or "fox" for an orange one */
+.btn { border: 0; border-radius: 999px; padding: 10px 18px; font-weight: 800; background: var(--pine); color: var(--pine-ink); }
+.btn.ghost { background: transparent; color: var(--ink); border: 2px solid var(--line); }
+.btn.fox { background: var(--fox); color: #fff; }
+.btn:hover { filter: brightness(1.06); }
+
+/* ---------- 1d. The stage: board on the left, side panel on the right ---------- */
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 20px; align-items: start; } /* 280px = side panel width */
+@media (max-width: 820px) { .stage { grid-template-columns: minmax(0, 1fr); } } /* narrower than 820px: panel moves below the board */
+.board-wrap { display: flex; justify-content: center; min-width: 0; }
+
+/* The board. JavaScript fills it with one <button class="cell"> per square, and
+   sets the number of rows and columns to match the level's grid size.
+   TO CHANGE the board's size: edit the width line. It uses whichever is smallest of
+   the available space, 680px, or 74% of the window height, so the board always fits on screen.
+   NOTE: if you change padding (6px) or gap (3px), also change pad and gap in placeFox() in the script,
+   or the fox won't line up with the squares. */
+.board {
+  position: relative; width: min(100%, 680px, 74vh); aspect-ratio: 1; max-width: 100%;
+  display: grid; gap: 3px; padding: 6px; border-radius: 16px;
+  background: var(--line); box-shadow: var(--shadow);
+}
+
+/* One grid square. "container-type: size" lets the problem text inside size itself
+   to the square (see the 100cqi in .prob below). */
+.cell {
+  position: relative; border: 0; border-radius: 7px; padding: 0; min-width: 0; min-height: 0;
+  background: var(--grass); container-type: size; overflow: hidden;
+  display: grid; place-items: center; transition: background .2s, transform .15s;
+}
+.cell.alt { background: var(--grass-2); }   /* every other square gets this, for the checkerboard */
+
+/* The problem text in a square. 100cqi = the square's full width, so
+   font-size = --k × square width. render() in the script sets --k smaller for
+   longer problems so they still fit. */
+.cell .prob {
+  font-family: var(--body); font-weight: 800; white-space: nowrap; font-variant-numeric: tabular-nums;
+  font-size: calc(var(--k, .2) * 100cqi); color: var(--ink); opacity: .82; line-height: 1;
+}
+
+/* What each extra class on a square means. render() in the script adds these:
+     .trail = walked already     .near  = fox can step here (glows)
+     .block = tree/rock/log      .fresh = blocker that just appeared (drops in)
+     .tent  = the goal square    .shake = clicked when too far away */
+.cell.trail { background: var(--trail); }
+.cell.trail svg.paw { width: 42%; height: 42%; fill: var(--trail-ink); opacity: .7; }
+.cell.near { background: var(--near); box-shadow: inset 0 0 0 3px rgba(255,255,255,.45); animation: glow 1.6s ease-in-out infinite; }
+.cell.near .prob { opacity: 1; color: #2A1606; }
+.cell.near:hover { transform: scale(1.05); z-index: 2; }
+.cell.block { cursor: default; }
+.cell.block svg { width: 86%; height: 86%; }
+.cell.block.fresh svg { animation: drop .45s cubic-bezier(.3,1.6,.5,1); }
+.cell.tent svg.tent { position: absolute; inset: 6%; width: 88%; height: 88%; opacity: .95; }
+.cell.tent .prob { position: relative; z-index: 1; background: var(--panel); border-radius: 6px; padding: 2px 4px; opacity: 1; }
+.cell.tent.near .prob { color: var(--ink); }
+.cell.shake { animation: shake .35s; }
+
+/* The fox is NOT inside a square. It floats on top of the board, and the script
+   moves it by changing its left/top. ("board > .fox" means only the fox on the board,
+   not the orange buttons, which also use the class name "fox".) The transition makes it slide there.
+   TO CHANGE how fast the fox moves: change .38s (seconds) in both places. */
+.board > .fox {
+  position: absolute; pointer-events: none; z-index: 5;
+  transition: left .38s cubic-bezier(.4,1.4,.6,1), top .38s cubic-bezier(.4,1.4,.6,1);
+  display: grid; place-items: center;
+}
+.board > .fox svg { width: 92%; height: 92%; filter: drop-shadow(0 3px 2px rgba(0,0,0,.25)); }
+.board > .fox.hop svg { animation: hop .38s; }
+
+/* Animations: glow (squares the fox can try), drop (new rock/log/tree),
+   hop (fox moving), shake (square too far away). */
+@keyframes glow { 50% { box-shadow: inset 0 0 0 3px rgba(255,255,255,.85); } }
+@keyframes drop { from { transform: translateY(-60%) scale(.6); opacity: 0; } }
+@keyframes hop { 50% { transform: translateY(-22%) scale(1.06); } }
+@keyframes shake { 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+/* Turns animations off for people who set "reduce motion" on their device. */
+@media (prefers-reduced-motion: reduce) {
+  .cell.near, .cell.block.fresh svg, .board > .fox.hop svg, .cell.shake { animation: none; }
+  .board > .fox { transition: none; }
+}
+
+/* ---------- 1e. Side panel: hints, legend, restart button ---------- */
+.side { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+.side h2 { font-family: var(--display); font-size: 1.2rem; margin: 0; line-height: 1.2; }
+.side p { margin: 0; color: var(--muted); }
+.legend { display: grid; grid-template-columns: 32px 1fr; gap: 8px 10px; align-items: center; font-size: .92rem; }
+.legend .sw { width: 32px; height: 32px; border-radius: 7px; background: var(--grass); display: grid; place-items: center; }
+.legend .sw svg { width: 80%; height: 80%; }
+.legend .sw.near { background: var(--near); }
+.legend .sw.trail { background: var(--trail); }
+.legend .sw.trail svg { fill: var(--trail-ink); width: 55%; height: 55%; }
+.mix { font-size: .85rem; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 12px; }
+.mix b { color: var(--ink); }
+.side .btn { align-self: flex-start; }
+
+/* ---------- 1f. Pop-up windows (question, settings, level end) ----------
+   .overlay = the dark see-through layer that covers the page
+   .card    = the white box in the middle */
+.overlay { position: fixed; inset: 0; z-index: 50; background: rgba(10,20,14,.55); display: grid; place-items: center;
+  padding: max(16px, env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) max(16px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.card { background: var(--panel); color: var(--ink); border-radius: 20px; width: min(100%, 420px); padding: 24px; box-shadow: var(--shadow); display: flex; flex-direction: column; gap: 16px; max-height: 100%; overflow: auto; }
+.card h2 { font-family: var(--display); margin: 0; font-size: 1.5rem; line-height: 1.15; text-wrap: balance; }
+.eyebrow { font-size: .72rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 800; color: var(--muted); }
+/* The big problem in the question pop-up. TO CHANGE its size: edit the clamp() values (smallest, preferred, largest). */
+.problem { font-family: var(--display); font-weight: 800; font-size: clamp(2.2rem, 10vw, 3.4rem); line-height: 1; text-align: center; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.answer-row { display: flex; gap: 10px; }
+.answer-row input { flex: 1; min-width: 0; font: 800 1.6rem var(--body); text-align: center; padding: 10px; border-radius: 12px; border: 2px solid var(--line); background: var(--bg); color: var(--ink); font-variant-numeric: tabular-nums; }
+.feedback { min-height: 1.5em; text-align: center; font-weight: 800; }
+.feedback.good { color: var(--good); }
+.feedback.bad { color: var(--bad); }
+.row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; }
+/* Settings pop-up: checkboxes for problem types, and the 1-2-3-4 digit buttons */
+fieldset { border: 0; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+legend { font-weight: 800; margin-bottom: 6px; padding: 0; }
+.checks { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.check { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; border: 2px solid var(--line); cursor: pointer; font-weight: 700; }
+.check input { width: 20px; height: 20px; accent-color: var(--fox); margin: 0; }
+.check .sym { margin-left: auto; font-family: var(--display); font-size: 1.3rem; color: var(--fox); }
+/* The digit buttons are really radio buttons. The round dot is hidden and the
+   <span> next to it is styled as a button that turns orange when chosen. */
+.digits { display: flex; gap: 8px; }
+.digits label { flex: 1; }
+.digits input { position: absolute; opacity: 0; pointer-events: none; }
+.digits span { display: block; text-align: center; padding: 10px 0; border-radius: 12px; border: 2px solid var(--line); font-weight: 800; cursor: pointer; }
+.digits input:checked + span { background: var(--fox); border-color: var(--fox); color: #fff; }
+.digits input:focus-visible + span { outline: 3px solid var(--fox); outline-offset: 2px; }
+.note { font-size: .85rem; color: var(--muted); margin: 0; }
+.note.warn { color: var(--bad); font-weight: 700; }
+/* ---------- 1g. Players: header button, side-panel list, players pop-up ---------- */
+.player-btn { display: flex; align-items: center; gap: 6px; }
+.player-btn b { color: var(--fox); max-width: 10ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.roster { display: flex; flex-direction: column; gap: 6px; }
+/* one player in the side panel: name on top, level and grid below, "Playing" tag on the right */
+.pl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 8px; text-align: left; padding: 8px 12px; border-radius: 12px; border: 2px solid var(--line); background: transparent; }
+.pl:hover { border-color: var(--near); }
+.pl.on { border-color: var(--fox); cursor: default; }
+.pl-name { font-weight: 800; overflow-wrap: anywhere; }
+.pl-meta { font-size: .85rem; color: var(--muted); grid-column: 1; font-variant-numeric: tabular-nums; }
+.pl-tag { grid-column: 2; grid-row: 1 / 3; align-self: center; background: var(--fox); color: #fff; border-radius: 999px; padding: 2px 10px; font-size: .75rem; font-weight: 800; }
+/* one player row in the players pop-up */
+.pl-list { display: flex; flex-direction: column; gap: 8px; }
+.pl-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; }
+.pl-row.on { border-color: var(--fox); }
+.pl-row .who { flex: 1; min-width: 0; }
+.pl-row .who b { display: block; overflow-wrap: anywhere; }
+.pl-row .who span { font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pl-row .acts { display: flex; gap: 6px; flex-wrap: wrap; }
+.btn.small { padding: 6px 14px; font-size: .9rem; }
+.btn.danger { background: var(--bad); color: #fff; }
+.btn:disabled { opacity: .55; cursor: default; filter: none; }
+
+/* Level-end pop-up: stars and the big picture */
+.stars { display: flex; justify-content: center; gap: 6px; }
+.stars svg { width: 44px; height: 44px; }
+.end-art { display: flex; justify-content: center; }
+.end-art svg { width: 110px; height: 110px; }
+</style>
+</head>
+<body>
+
+
+<!-- ==========================================================================
+     PART 2: HTML (the page)
+     Elements the script needs to find have an id="...". The script finds them
+     with $("id"). If you rename an id here, rename it in the script too.
+     ========================================================================== -->
+<div class="app">
+
+  <!-- 2a. Header: game title, four stat boxes, Settings button.
+       The script updates the numbers in the stat boxes (ids sLevel, sGrid, sSolved, sWrong)
+       at the end of render(). -->
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#spr-fox"></use></svg>
+      <h1>Fox <span>Run</span></h1>
+    </div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><span class="lbl">Level</span><span class="val" id="sLevel">1</span></div>
+      <div class="stat"><span class="lbl">Grid</span><span class="val" id="sGrid">5×5</span></div>
+      <div class="stat"><span class="lbl">Solved</span><span class="val" id="sSolved">0</span></div>
+      <div class="stat"><span class="lbl">Rocks</span><span class="val" id="sWrong">0</span></div>
+    </div>
+    <!-- shows who is playing; opens the players pop-up (2g) -->
+    <button class="btn ghost player-btn" id="btnPlayer" type="button">Player: <b id="pName">Choose</b></button>
+    <button class="btn" id="btnSettings" type="button">Settings</button>
+  </header>
+
+  <main class="stage">
+    <!-- 2b. The board. It starts empty; render(true) in the script fills it with squares and the fox. -->
+    <div class="board-wrap"><div class="board" id="board" role="grid" aria-label="Fox Run trail"></div></div>
+
+    <!-- 2c. Side panel. The script changes the heading and hint text with setHint(). -->
+    <aside class="side">
+      <h2 id="hintTitle">Get the fox to the tent</h2>
+      <p id="hint">Tap a glowing square next to the fox and solve its problem. Get it right and the fox moves there. Get it wrong and the square fills with a rock, log or tree.</p>
+      <!-- Legend: a small sample square next to each label -->
+      <div class="legend">
+        <div class="sw near"></div><div>Squares the fox can try</div>
+        <div class="sw trail"><svg viewBox="0 0 100 100"><use href="#spr-paw"></use></svg></div><div>Trail already walked (free to cross)</div>
+        <div class="sw"><svg viewBox="0 0 100 100"><use href="#spr-tree"></use></svg></div><div>Trees, rocks and logs block the way</div>
+        <div class="sw"><svg viewBox="0 0 100 100"><use href="#spr-tent"></use></svg></div><div>The tent: solve it to finish</div>
+      </div>
+      <p class="note">On a keyboard, use the arrow keys to pick a direction.</p>
+      <!-- Players list: renderRoster() in the script fills this with one button per player.
+           Tapping another player's name switches to her game. -->
+      <h2>Players</h2>
+      <div class="roster" id="roster"></div>
+      <button class="btn ghost small" id="btnManage" type="button">Add or remove players</button>
+      <div class="mix" id="mix"></div> <!-- filled by render(): "Practicing addition, subtraction with up to 1 digit..." -->
+      <button class="btn ghost" id="btnRestart" type="button">New trail for this level</button>
+    </aside>
+  </main>
+</div>
+
+<!-- 2d. QUESTION POP-UP. Opens when a glowing square is tapped (openQuestion() in the script).
+     Pressing Check (or Enter) "submits" the form, and the script's qForm submit handler checks the answer. -->
+<div class="overlay" id="qOverlay" hidden>
+  <form class="card" id="qForm" role="dialog" aria-modal="true" aria-labelledby="qProblem" autocomplete="off">
+    <div class="eyebrow" id="qEyebrow">Solve to move</div>
+    <div class="problem" id="qProblem">7 × 8</div>
+    <div class="answer-row">
+      <!-- inputmode="numeric" brings up the number keypad on phones and tablets -->
+      <input id="qAnswer" type="text" inputmode="numeric" pattern="[0-9]*" aria-label="Your answer" placeholder="?">
+      <button class="btn fox" type="submit" id="qSubmit">Check</button>
+    </div>
+    <div class="feedback" id="qFeedback" aria-live="assertive"></div> <!-- "Correct!" or "Not quite..." appears here -->
+    <div class="row"><button class="btn ghost" type="button" id="qCancel">Pick another square</button></div>
+  </form>
+</div>
+
+<!-- 2e. SETTINGS POP-UP. The script reads these checkboxes and radio buttons when Done is pressed.
+     TO CHANGE which problem types are offered: the value="..." on each checkbox must match a name
+     in OPS at the top of the script (add, sub, mul, div). To add a new type you'd add a checkbox here,
+     an entry in OPS, a line in makeProblem(), and an entry in opBoxes in the settings section. -->
+<div class="overlay" id="setOverlay" hidden>
+  <form class="card" id="setForm" role="dialog" aria-modal="true" aria-labelledby="setTitle">
+    <h2 id="setTitle">Settings</h2>
+    <fieldset>
+      <legend>Problem types</legend>
+      <div class="checks">
+        <label class="check"><input type="checkbox" id="opAdd" value="add"> Addition <span class="sym">+</span></label>
+        <label class="check"><input type="checkbox" id="opSub" value="sub"> Subtraction <span class="sym">−</span></label>
+        <label class="check"><input type="checkbox" id="opMul" value="mul"> Multiplication <span class="sym">×</span></label>
+        <label class="check"><input type="checkbox" id="opDiv" value="div"> Division <span class="sym">÷</span></label>
+      </div>
+      <p class="note" id="opWarn"></p> <!-- warning if someone tries to uncheck every box -->
+    </fieldset>
+    <fieldset>
+      <legend>Max digits per number</legend>
+      <!-- TO CHANGE the digit choices (for example, add 5): copy a <label> line with a new id/value,
+           and add the number to the [1, 2, 3, 4] list in start() at the bottom of the script. -->
+      <div class="digits">
+        <label><input type="radio" name="digits" id="dig1" value="1"><span>1</span></label>
+        <label><input type="radio" name="digits" id="dig2" value="2"><span>2</span></label>
+        <label><input type="radio" name="digits" id="dig3" value="3"><span>3</span></label>
+        <label><input type="radio" name="digits" id="dig4" value="4"><span>4</span></label>
+      </div>
+      <p class="note">1 digit gives problems like 7 + 5 or 56 ÷ 8. Division always comes out even.</p>
+    </fieldset>
+    <div class="row">
+      <button class="btn ghost" type="button" id="setReset">Restart at level 1</button>
+      <button class="btn" type="submit">Done</button>
+    </div>
+  </form>
+</div>
+
+<!-- 2f. LEVEL-END POP-UP. Used for both winning and getting blocked. showEnd() in the
+     script fills in the picture, title, stars and text. -->
+<div class="overlay" id="endOverlay" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="endTitle">
+    <div class="end-art" id="endArt"></div>
+    <h2 id="endTitle" style="text-align:center">Level complete!</h2>
+    <div class="stars" id="endStars"></div>
+    <p class="note" id="endText" style="text-align:center"></p>
+    <div class="row" style="justify-content:center">
+      <button class="btn ghost" type="button" id="endRetry">Try again</button>
+      <button class="btn fox" type="button" id="endNext">Next level</button>
+    </div>
+  </div>
+</div>
+
+<!-- 2g. PLAYERS POP-UP. Opens on first visit, from the "Player" button, and from
+     "Add or remove players". renderPlayersDialog() in the script fills #playerList.
+     Each player keeps her own level, grid, totals and settings. -->
+<div class="overlay" id="playersOverlay" hidden>
+  <div class="card" role="dialog" aria-modal="true" aria-labelledby="plTitle">
+    <h2 id="plTitle">Who's playing?</h2>
+    <div class="pl-list" id="playerList"></div>
+    <form class="answer-row" id="addForm" autocomplete="off">
+      <input id="newName" type="text" maxlength="20" placeholder="New player's name" aria-label="New player's name" style="font-size:1.1rem">
+      <button class="btn fox" type="submit" id="addBtn">Add player</button>
+    </form>
+    <p class="note" id="plNote" aria-live="polite"></p>
+    <p class="note" id="syncNote"></p>
+    <div class="row"><button class="btn ghost" type="button" id="plClose">Close</button></div>
+  </div>
+</div>
+
+<!-- ==========================================================================
+     PART 3: SVG PICTURES
+     Each picture is a <symbol> drawn once on a 100×100 canvas: x goes left to right,
+     y goes top to bottom. Anywhere on the page, <use href="#spr-fox"> draws a copy.
+     In the script, svgUse("fox") makes that code for you.
+
+     TO CHANGE a picture: edit its shapes, or change a fill="#..." color.
+       polygon points="x1,y1 x2,y2 ..."   a shape with straight sides
+       circle / ellipse cx cy             a round shape centered at (cx, cy)
+       rect x y width height              a rectangle (rx rounds the corners)
+       path d="M... Q... L... Z"          a free-form shape (M = move, L = line, Q = curve, Z = close)
+     To add a new picture, copy a <symbol>, give it a new id starting with "spr-",
+     and use it with svgUse("yourname").
+     ========================================================================== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- THE FOX: cartoon explorer standing upright and waving, with a green scarf and backpack straps.
+         Drawn back to front: tail, feet, body, belly, straps, arms, head (the original fox face
+         shrunk to 65% by the transform), then the scarf on top.
+         TO CHANGE the scarf color: edit #2E8A6A (scarf) and #24705A (hanging end). -->
+    <symbol id="spr-fox" viewBox="0 0 100 100">
+      <!-- tail and white tail tip -->
+      <path d="M60 78 Q92 80 92 56 Q90 44 80 48 Q84 64 62 68Z" fill="#E3702A"/>
+      <path d="M80 48 Q90 44 92 56 Q88 52 83 54Z" fill="#FFF8F0"/>
+      <!-- feet -->
+      <rect x="38" y="80" width="10" height="14" rx="5" fill="#3A2416"/>
+      <rect x="52" y="80" width="10" height="14" rx="5" fill="#3A2416"/>
+      <!-- body, white belly, backpack straps -->
+      <path d="M33 84 Q31 60 42 52 L58 52 Q69 60 67 84Z" fill="#E3702A"/>
+      <ellipse cx="50" cy="71" rx="9" ry="11" fill="#FFF8F0"/>
+      <path d="M41 56 L41 80 M59 56 L59 80" stroke="#6B4A2B" stroke-width="3" stroke-linecap="round"/>
+      <!-- arms: one down, one waving, with dark paws -->
+      <path d="M37 62 L29 76" stroke="#E3702A" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="29" cy="76" r="4" fill="#3A2416"/>
+      <path d="M63 62 L73 50" stroke="#E3702A" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="73" cy="50" r="4" fill="#3A2416"/>
+      <!-- head: the original fox face, scaled to 65% and moved to the top -->
+      <g transform="translate(17.5 -7) scale(.65)">
+      <polygon points="14,10 42,38 20,52" fill="#E3702A"/>
+      <polygon points="86,10 58,38 80,52" fill="#E3702A"/>
+      <polygon points="19,20 34,36 23,44" fill="#3A2416"/>
+      <polygon points="81,20 66,36 77,44" fill="#3A2416"/>
+      <path d="M18 44 Q50 22 82 44 Q88 62 50 90 Q12 62 18 44Z" fill="#E3702A"/>
+      <path d="M20 56 Q36 60 50 90 Q26 78 20 56Z" fill="#FFF8F0"/>
+      <path d="M80 56 Q64 60 50 90 Q74 78 80 56Z" fill="#FFF8F0"/>
+      <ellipse cx="37" cy="55" rx="4.5" ry="5.5" fill="#24160D"/>
+      <ellipse cx="63" cy="55" rx="4.5" ry="5.5" fill="#24160D"/>
+      <circle cx="38.5" cy="53" r="1.5" fill="#fff"/>
+      <circle cx="64.5" cy="53" r="1.5" fill="#fff"/>
+      <ellipse cx="50" cy="84" rx="5" ry="3.8" fill="#24160D"/>
+      </g>
+      <!-- scarf (drawn last so it sits over the chin) and its hanging end -->
+      <path d="M38 52 Q50 60 62 52 L63 57 Q50 65 37 57Z" fill="#2E8A6A"/>
+      <path d="M56 58 L60 70 L64 68 L60 57Z" fill="#24705A"/>
+    </symbol>
+    <!-- Tent: flagpole, flag, tent body, shaded side, doorway, open flap, ground -->
+    <symbol id="spr-tent" viewBox="0 0 100 100">
+      <line x1="50" y1="14" x2="50" y2="4" stroke="#6B4A2B" stroke-width="3"/>
+      <polygon points="50,4 66,9 50,14" fill="#E3702A"/>
+      <polygon points="50,14 92,86 8,86" fill="#2E8A6A"/>
+      <polygon points="50,14 92,86 64,86" fill="#24705A"/>
+      <polygon points="50,40 64,86 36,86" fill="#1B2B22"/>
+      <polygon points="50,40 36,86 30,86" fill="#F2C14E"/>
+      <rect x="4" y="85" width="92" height="5" rx="2.5" fill="#6B4A2B"/>
+    </symbol>
+    <!-- Rock (appears after a wrong answer) -->
+    <symbol id="spr-rock" viewBox="0 0 100 100">
+      <path d="M10 84 Q8 58 26 48 Q38 26 62 34 Q86 40 90 84Z" fill="#8A938C"/>
+      <path d="M30 84 Q40 62 62 56 Q80 60 90 84Z" fill="#6E7770"/>
+      <path d="M28 52 Q38 36 56 40" stroke="#B9C1BA" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <rect x="6" y="82" width="88" height="5" rx="2.5" fill="#4B5A4F" opacity=".5"/>
+    </symbol>
+    <!-- Log with a little sprout (appears after a wrong answer) -->
+    <symbol id="spr-log" viewBox="0 0 100 100">
+      <rect x="8" y="42" width="80" height="34" rx="17" fill="#8B5A33"/>
+      <path d="M18 52 H62 M24 64 H70" stroke="#6A4224" stroke-width="3" stroke-linecap="round"/>
+      <ellipse cx="78" cy="59" rx="13" ry="17" fill="#D9A86A"/>
+      <ellipse cx="78" cy="59" rx="7" ry="10" fill="none" stroke="#A9773F" stroke-width="2.5"/>
+      <ellipse cx="78" cy="59" rx="2.5" ry="3.5" fill="#A9773F"/>
+      <path d="M40 42 Q42 30 52 28" stroke="#4E8A3C" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="54" cy="27" rx="6" ry="3.5" fill="#5FA34A"/>
+    </symbol>
+    <!-- Pine tree (maze walls, and after a wrong answer) -->
+    <symbol id="spr-tree" viewBox="0 0 100 100">
+      <rect x="44" y="74" width="12" height="18" rx="2" fill="#6B4A2B"/>
+      <polygon points="50,6 78,46 22,46" fill="#2F7A4E"/>
+      <polygon points="50,24 86,78 14,78" fill="#246A42"/>
+      <polygon points="50,24 86,78 56,78" fill="#1D5A37"/>
+      <polygon points="50,6 78,46 56,46" fill="#266B43"/>
+    </symbol>
+    <!-- Berry bush (maze walls only) -->
+    <symbol id="spr-bush" viewBox="0 0 100 100">
+      <circle cx="32" cy="62" r="20" fill="#3F8A4F"/>
+      <circle cx="66" cy="60" r="22" fill="#357D45"/>
+      <circle cx="50" cy="44" r="22" fill="#4A9A5A"/>
+      <circle cx="44" cy="40" r="4" fill="#C8473A"/>
+      <circle cx="60" cy="52" r="4" fill="#C8473A"/>
+      <circle cx="34" cy="60" r="4" fill="#C8473A"/>
+    </symbol>
+    <!-- Paw print (walked squares). It has no fill of its own, so CSS colors it. -->
+    <symbol id="spr-paw" viewBox="0 0 100 100">
+      <ellipse cx="50" cy="66" rx="20" ry="17"/>
+      <ellipse cx="24" cy="42" rx="9" ry="11"/>
+      <ellipse cx="41" cy="28" rx="9" ry="11"/>
+      <ellipse cx="59" cy="28" rx="9" ry="11"/>
+      <ellipse cx="76" cy="42" rx="9" ry="11"/>
+    </symbol>
+    <!-- Star (level-end rating). It has no fill of its own, so the script colors it orange or gray. -->
+    <symbol id="spr-star" viewBox="0 0 100 100">
+      <polygon points="50,6 63,36 95,38 70,59 78,92 50,74 22,92 30,59 5,38 37,36"/>
+    </symbol>
+  </defs>
+</svg>
+
+<script>
+/* ==========================================================================
+   PART 4: JAVASCRIPT (the game logic)
+
+   The code is wrapped in (() => { ... })(); so its variables stay private and
+   can't clash with anything else on the page.
+
+   Sections, in order:
+     4a. Settings and game data       4g. Moving and level end
+     4b. Players and saving           4h. Keyboard controls
+     4c. Making math problems         4i. Settings pop-up
+     4d. Building a level             4j. Players pop-up
+     4e. Drawing the board            4k. Starting the game
+     4f. Answering a question
+   ========================================================================== */
+(() => {
+
+  /* ---------- 4a. Settings and game data ---------- */
+
+  // The four problem types. "sym" is shown on screen; "word" is read aloud by screen readers.
+  const OPS = {
+    add: { sym: "+", word: "plus" },
+    sub: { sym: "−", word: "minus" },
+    mul: { sym: "×", word: "times" },
+    div: { sym: "÷", word: "divided by" },
+  };
+
+  // What can appear on a square after a wrong answer. One is picked at random.
+  // TO CHANGE: remove one to stop it appearing, or add "bush" (it already has a picture).
+  const BLOCKERS = ["rock", "log", "tree"];
+
+  // Shortcut: $("board") means document.getElementById("board").
+  const $ = (id) => document.getElementById(id);
+
+  // Settings for a brand-new player. Each player then keeps her own settings.
+  // TO CHANGE the defaults: for example { ops: ["mul"], digits: 1 } for times tables only.
+  // (Players who already exist keep their saved settings.)
+  const DEFAULT_SETTINGS = { ops: ["add", "sub"], digits: 1 };
+  let settings = { ops: [...DEFAULT_SETTINGS.ops], digits: DEFAULT_SETTINGS.digits }; // the current player's settings
+
+  // ALL the information about the current game. newLevel() creates it. It looks like:
+  //   state = {
+  //     level: 3,              // current level number
+  //     N: 7,                  // grid is N × N squares
+  //     cells: [ ... ],        // one object per square (N*N of them), see below
+  //     fox: { r: 0, c: 0 },   // fox's row and column (0,0 = top-left)
+  //     wrong: 0, solved: 0,   // wrong and right answers this level
+  //     totalSolved, totalWrong // running totals across all levels
+  //   }
+  // Each square in cells looks like:
+  //   { block: null | "tree" | "bush" | "rock" | "log",   // null means open
+  //     visited: true/false,                              // fox has walked here
+  //     problem: { op, a, b, ans, text } }                // e.g. text "7 × 8", ans 56
+  //
+  // The grid is stored as one long list, row by row. To convert:
+  //   list position  i = r * N + c
+  //   row            r = Math.floor(i / N)
+  //   column         c = i % N
+  // So the top-left square is cells[0] and the tent is cells[N*N - 1].
+  let state = null;
+
+  let pending = null; // the square whose question is open right now: {r, c}
+  let busy = false;   // true while "Correct!" / "Not quite" is showing, so clicks are ignored
+
+  /* ---------- 4b. Players and saving ----------
+     Every player has a "profile" stored under an id made from her name ("Ava" → "ava"):
+       players = {
+         ava: { name: "Ava", level: 4, N: 7, settings: {...}, state: {...},
+                totalSolved: 52, totalWrong: 6, updatedAt: 1764440000000 },
+         mia: { ... }
+       }
+     `state` inside a profile is her whole game in progress, so switching players
+     picks up exactly where she left off.
+
+     Profiles are saved in two places:
+       1. The shared game store (the page's "db"). It belongs to this published game,
+          so progress follows the player to any device that opens the game while
+          signed in. Each player is one document at "players/<id>".
+       2. This browser's localStorage, as a backup. It's used when the shared store
+          isn't available (signed out, or the page opened as a file).
+     The shared store is optional: if it's missing, everything still works on one device. */
+
+  let players = {};        // id → profile (see above)
+  let currentId = null;    // id of the player who is playing right now
+  let db = null;           // the shared store, or null if this view can't use it
+  let syncState = "loading"; // "loading" | "shared" | "slow" | "local" | "readonly" (see renderSync)
+
+  // localStorage helpers. try/catch keeps the game working when storage is blocked (private browsing).
+  function load(key) { try { const v = localStorage.getItem(key); return v ? JSON.parse(v) : null; } catch { return null; } }
+  function store(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch {} }
+  const clone = (x) => JSON.parse(JSON.stringify(x));
+
+  // Saves the current player's game. Called after every change to state or settings.
+  function save() {
+    if (!currentId || !state || !players[currentId]) return; // nobody chosen yet: nothing to save
+    players[currentId] = {
+      name: players[currentId].name,
+      level: state.level, N: state.N,
+      settings: { ops: [...settings.ops], digits: settings.digits },
+      totalSolved: state.totalSolved, totalWrong: state.totalWrong,
+      state, updatedAt: Date.now(),
+    };
+    store("foxrun.players", players);
+    store("foxrun.current", currentId);
+    queueCloudSave(currentId);
+    renderRoster();
+  }
+
+  // Writes to the shared store happen one at a time, in order. `uploading` remembers which
+  // players are waiting so a live update from the store doesn't drop them meanwhile.
+  const uploading = new Set();
+  let cloudBusy = false;
+  function queueCloudSave(id) {
+    if (!db || syncState === "readonly" || syncState === "local") return;
+    uploading.add(id);
+    if (!cloudBusy) flushCloud();
+  }
+  async function flushCloud() {
+    cloudBusy = true;
+    while (uploading.size) {
+      const id = uploading.values().next().value;
+      const p = players[id];
+      if (p) {
+        try { await writeWithRetry(db.doc("players/" + id), clone(p)); }
+        catch {
+          // the store refused (no permission, or full): keep saving on this device only
+          syncState = "readonly"; uploading.clear(); renderSync(); break;
+        }
+      }
+      uploading.delete(id);
+    }
+    cloudBusy = false;
+  }
+  async function writeWithRetry(ref, body) {
+    try { await ref.set(body); }
+    catch (e) {
+      if (e?.code !== "unavailable") throw e;           // a real refusal: give up
+      await new Promise((r) => setTimeout(r, 500 + Math.random() * 700)); // a hiccup: wait and try once more
+      await ref.set(body);
+    }
+  }
+
+  // ----- Checking saved data -----
+  // Saved data could be old, damaged, or edited by hand, so it's checked before use.
+  // This also keeps anything strange from being drawn on the page.
+  const ALL_BLOCKS = ["tree", "bush", "rock", "log"];
+  const PROB_RE = /^\d+ [+−×÷] \d+$/; // what problem text must look like: "56 ÷ 8"
+  const hasOp = (o) => Object.prototype.hasOwnProperty.call(OPS, o);
+  const validId = (id) => typeof id === "string" && /^[a-z0-9-]{1,40}$/.test(id);
+  function validSettings(s) {
+    return !!s && Array.isArray(s.ops) && s.ops.length > 0 && s.ops.every(hasOp) && [1, 2, 3, 4].includes(s.digits);
+  }
+  function validState(st) {
+    if (!st || typeof st !== "object") return false;
+    const N = st.N;
+    if (!Number.isInteger(N) || N < 3 || N > 25 || !Array.isArray(st.cells) || st.cells.length !== N * N) return false;
+    if (!Number.isInteger(st.level) || st.level < 1) return false;
+    const f = st.fox;
+    if (!f || !Number.isInteger(f.r) || !Number.isInteger(f.c) || f.r < 0 || f.c < 0 || f.r >= N || f.c >= N) return false;
+    return st.cells.every((c) => c && (c.block == null || ALL_BLOCKS.includes(c.block)) &&
+      (c.problem == null || (typeof c.problem.text === "string" && PROB_RE.test(c.problem.text) && Number.isFinite(c.problem.ans) && hasOp(c.problem.op))));
+  }
+  // Turns saved data into a clean profile, or null if it isn't usable.
+  function cleanProfile(v) {
+    if (!v || typeof v !== "object" || typeof v.name !== "string" || !v.name.trim()) return null;
+    const level = Number.isInteger(v.level) && v.level > 0 ? v.level : 1;
+    return {
+      name: v.name.trim().slice(0, 20),
+      level, N: Number.isInteger(v.N) ? v.N : gridSize(level),
+      settings: validSettings(v.settings) ? { ops: [...v.settings.ops], digits: v.settings.digits } : null,
+      state: validState(v.state) ? clone(v.state) : null,
+      totalSolved: Number.isFinite(v.totalSolved) ? v.totalSolved : 0,
+      totalWrong: Number.isFinite(v.totalWrong) ? v.totalWrong : 0,
+      updatedAt: Number.isFinite(v.updatedAt) ? v.updatedAt : 0,
+    };
+  }
+
+  // Makes an id from a name: "Ava Rose" → "ava-rose". Names that have no letters a–z
+  // (for example, other alphabets) get a number-based id instead.
+  function makeId(name) {
+    const slug = name.toLowerCase().normalize("NFKD").replace(/[̀-ͯ]/g, "")
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
+    if (slug) return slug;
+    let h = 0; for (const ch of name) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+    return "p-" + h.toString(36);
+  }
+
+  // ----- Connecting to the shared store -----
+  async function connectCloud() {
+    syncState = "loading"; renderSync();
+    // If nothing arrives within 10 seconds, let them play and add players anyway.
+    const timer = setTimeout(() => { if (syncState === "loading") { syncState = db ? "slow" : "local"; renderSync(); } }, 10000);
+    try { db = (await window.claude?.use?.("db")) ?? null; } catch { db = null; }
+    if (!db) { clearTimeout(timer); syncState = "local"; renderSync(); return; }
+
+    let first = true;
+    // Listen to the "players" collection. This runs now, and again whenever any player's
+    // progress changes (on this device or another one).
+    db.collection("players").onSnapshot((snap) => {
+      if (first && snap.metadata.fromCache) return; // wait for the confirmed copy before merging
+      clearTimeout(timer);
+      if (syncState !== "readonly") syncState = "shared";
+
+      const remote = {};
+      for (const d of snap.docs) { const p = cleanProfile(d.data()); if (p && validId(d.id)) remote[d.id] = p; }
+
+      let adopt = false;
+      if (first) {
+        first = false;
+        // First contact: merge players saved only on this device with the shared ones.
+        // For a player saved in both places, the more recently played copy wins.
+        const toUpload = [];
+        for (const [id, p] of Object.entries(players)) {
+          const r = remote[id];
+          if (!r || p.updatedAt > r.updatedAt) { remote[id] = p; toUpload.push(id); }
+          else if (id === currentId && !busy && !overlayOpen()) adopt = true; // she played further on another device
+        }
+        players = remote;
+        toUpload.forEach(queueCloudSave);
+      } else {
+        // Later updates: keep this device's live copy of the current player and of any
+        // player still uploading; take everything else from the store.
+        for (const id of [currentId, ...uploading]) if (id && players[id] && (remote[id] || uploading.has(id))) remote[id] = players[id];
+      }
+      players = remote;
+      store("foxrun.players", players);
+      if (adopt) loadPlayer(currentId);
+
+      // The current player was removed on another device: ask who's playing.
+      if (currentId && !players[currentId]) { currentId = null; store("foxrun.current", null); openPlayers(); }
+      renderRoster(); renderSync();
+    }, () => { clearTimeout(timer); syncState = "local"; renderSync(); });
+  }
+
+  /* ---------- 4c. Making math problems ---------- */
+
+  const rand = (a, b) => a + Math.floor(Math.random() * (b - a + 1)); // random whole number from a to b
+  const pick = (arr) => arr[Math.floor(Math.random() * arr.length)];  // random item from a list
+
+  // A random number with exactly k digits. k=2 gives 10–99, k=3 gives 100–999.
+  // For k=1, min sets the lowest value (1 gives 1–9; 2 gives 2–9).
+  function numWithDigits(k, min = 1) {
+    const lo = k === 1 ? min : 10 ** (k - 1);
+    return rand(lo, 10 ** k - 1);
+  }
+
+  // A random number that respects the "max digits" setting. With 3 digits chosen,
+  // the number has 2 or 3 digits, so problems aren't all huge.
+  // TO CHANGE: use `const k = rand(1, d);` to allow any size from 1 digit up to the max,
+  // or `const k = d;` to always use the full number of digits.
+  function someNum(min = 1) {
+    const d = settings.digits;
+    const k = d === 1 ? 1 : rand(Math.max(1, d - 1), d);
+    return numWithDigits(k, min);
+  }
+
+  // Makes one problem using a random type from the player's settings.
+  // Returns { op, a, b, ans, text }, for example { op:"mul", a:7, b:8, ans:56, text:"7 × 8" }.
+  // TO CHANGE the rules for a problem type, edit its line:
+  function makeProblem() {
+    const op = pick(settings.ops);
+    let a, b, ans;
+    // Addition: two random numbers.
+    if (op === "add") { a = someNum(); b = someNum(); ans = a + b; }
+    // Subtraction: if the second number is bigger, swap them so the answer is never negative.
+    else if (op === "sub") { a = someNum(); b = someNum(); if (b > a) [a, b] = [b, a]; ans = a - b; }
+    // Multiplication: two random numbers. (To make it easier, try b = rand(2, 9) for a one-digit second number.)
+    else if (op === "mul") { a = someNum(); b = someNum(); ans = a * b; }
+    // Division: pick the divisor (at least 2) and the answer first, then multiply to get the number
+    // being divided. That way it always divides evenly: b=8, ans=7 → a=56 → "56 ÷ 8".
+    else { b = someNum(2); ans = someNum(1); a = b * ans; }
+    return { op, a, b, ans, text: `${a} ${OPS[op].sym} ${b}` };
+  }
+
+  /* ---------- 4d. Building a level ---------- */
+
+  // Grid size for each level: 5, 5, 7, 7, 9, 9, 11, 11, 11...
+  // Odd sizes are needed because the maze builder puts "rooms" on even rows and columns,
+  // and the tent's corner must be a room.
+  // TO CHANGE: raise 11 to allow bigger grids (13, 15...). Change "5 +" to start bigger.
+  // Change "/ 2" to "/ 3" to grow every third level instead of every second.
+  // Keep sizes odd.
+  function gridSize(level) { return Math.min(11, 5 + 2 * Math.floor((level - 1) / 2)); }
+
+  // Can you walk from `from` to `to` without crossing a blocked square?
+  // Uses "breadth-first search": start at `from`, visit every open neighbor,
+  // then their neighbors, and so on, until reaching `to` (true) or running out of squares (false).
+  // Used twice: to make sure a new level can be finished, and after every move or wrong answer.
+  function reachable(cells, N, from, to) {
+    const seen = new Set([from.r * N + from.c]); // squares already visited
+    const q = [from];                            // squares waiting to be explored
+    while (q.length) {
+      const { r, c } = q.shift();
+      if (r === to.r && c === to.c) return true;
+      for (const [dr, dc] of [[1,0],[-1,0],[0,1],[0,-1]]) { // down, up, right, left
+        const nr = r + dr, nc = c + dc, i = nr * N + nc;
+        // skip if off the board, already seen, or blocked
+        if (nr < 0 || nc < 0 || nr >= N || nc >= N || seen.has(i) || cells[i].block) continue;
+        seen.add(i); q.push({ r: nr, c: nc });
+      }
+    }
+    return false;
+  }
+
+  // Decides which squares start blocked by trees and bushes.
+  // Returns a list of true/false, one per square (true = blocked).
+  function buildLayout(level, N) {
+    const blocked = new Array(N * N).fill(false);
+
+    if (level === 1) {
+      // LEVEL 1: no maze, just scattered trees.
+      // TO CHANGE how many: 0.14 means each square has a 14% chance of a tree.
+      for (let i = 0; i < N * N; i++) blocked[i] = Math.random() < 0.14;
+
+    } else {
+      // LEVEL 2 AND UP: a real maze.
+      // Step 1: fill the whole grid with trees.
+      blocked.fill(true);
+      const open = (r, c) => { blocked[r * N + c] = false; };
+
+      // Step 2: dig paths ("recursive backtracker" method).
+      // Squares where both the row and column are even are "rooms". Starting at the top-left
+      // room, step two squares to a random room not dug yet, clearing the square in between.
+      // At a dead end, back up (the stack remembers the way back) and try another direction.
+      // When the stack is empty, every room is connected.
+      const stack = [[0, 0]]; open(0, 0);
+      while (stack.length) {
+        const [r, c] = stack[stack.length - 1];
+        // rooms two steps away that are on the board and not dug yet;
+        // each entry also holds the in-between square (wr, wc)
+        const nbrs = [[2,0],[-2,0],[0,2],[0,-2]].map(([dr, dc]) => [r + dr, c + dc, r + dr / 2, c + dc / 2])
+          .filter(([nr, nc]) => nr >= 0 && nc >= 0 && nr < N && nc < N && blocked[nr * N + nc]);
+        if (!nbrs.length) { stack.pop(); continue; } // dead end: back up
+        const [nr, nc, wr, wc] = pick(nbrs);
+        open(wr, wc); open(nr, nc); stack.push([nr, nc]);
+      }
+
+      // Step 3: "braiding". A perfect maze has only one route, so one wrong answer would
+      // block the way. This step clears some extra trees at random to make loops and shortcuts.
+      // braid is the chance a wall square gets cleared: 60% at level 2, 6% less each level, never below 18%.
+      // TO CHANGE difficulty: smaller numbers = fewer shortcuts = harder and longer mazes.
+      //   0.6  = how open level 2 is
+      //   0.06 = how much harder each level gets
+      //   0.18 = the hardest it ever gets
+      const braid = Math.max(0.18, 0.6 - 0.06 * (level - 2));
+      for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+        const i = r * N + c;
+        if (!blocked[i]) continue;
+        // "pillars" (odd row AND odd column) sit at the corners between paths;
+        // clearing them makes open patches, so they're cleared less often (braid / 4)
+        const pillar = r % 2 === 1 && c % 2 === 1;
+        if (Math.random() < (pillar ? braid / 4 : braid)) blocked[i] = false;
+      }
+    }
+
+    // The start (top-left) and the tent (bottom-right) are always open.
+    blocked[0] = false; blocked[N * N - 1] = false;
+    return blocked;
+  }
+
+  // Creates a brand-new level and draws it.
+  // `totals` carries the running totals over from the previous level (null to start fresh).
+  function newLevel(level, totals) {
+    const N = gridSize(level);
+    let cells;
+    // Keep building layouts until one can be finished (usually the first one works).
+    for (let tries = 0; tries < 200; tries++) {
+      const layout = buildLayout(level, N);
+      // Turn true/false into square objects. Blocked squares are 70% trees, 30% bushes.
+      // TO CHANGE the mix: edit 0.7 (1 = all trees, 0 = all bushes).
+      cells = layout.map((b) => ({ block: b ? (Math.random() < 0.7 ? "tree" : "bush") : null, visited: false, problem: null }));
+      if (reachable(cells, N, { r: 0, c: 0 }, { r: N - 1, c: N - 1 })) break;
+    }
+    // Give every open square except the start a math problem.
+    cells.forEach((cell, i) => { if (!cell.block && i !== 0) cell.problem = makeProblem(); });
+    cells[0].visited = true; // the fox starts here
+    state = {
+      level, N, cells, fox: { r: 0, c: 0 }, wrong: 0, solved: 0,
+      totalSolved: totals?.totalSolved ?? 0, totalWrong: totals?.totalWrong ?? 0,
+    };
+    render(true); // true = build the board from scratch (the grid size may have changed)
+    save();
+  }
+
+  // Gives every unsolved square a new problem. Called when settings change mid-level.
+  function refreshProblems() {
+    state.cells.forEach((cell, i) => { if (!cell.block && !cell.visited && i !== 0) cell.problem = makeProblem(); });
+  }
+
+  /* ---------- 4e. Drawing the board ---------- */
+
+  const board = $("board");
+  let foxEl = null; // the floating fox element on top of the board
+
+  // True if square (r, c) is directly up, down, left or right of the fox, and not blocked.
+  // (Distance = rows apart + columns apart; exactly 1 means a neighbor. Diagonals are 2.)
+  // TO CHANGE: to allow diagonal moves, replace the distance check with
+  //   Math.max(Math.abs(fox.r - r), Math.abs(fox.c - c)) !== 1
+  // (also update reachable() and the arrow keys to match).
+  function isNear(r, c) {
+    const { fox, N, cells } = state;
+    if (Math.abs(fox.r - r) + Math.abs(fox.c - c) !== 1) return false;
+    const cell = cells[r * N + c];
+    return !cell.block;
+  }
+
+  // Makes the HTML that draws one of the PART 3 pictures. svgUse("rock") → a rock.
+  function svgUse(id, cls = "") { return `<svg class="${cls}" viewBox="0 0 100 100" aria-hidden="true"><use href="#spr-${id}"></use></svg>`; }
+
+  // A problem in words for screen readers, for example "7 times 8".
+  function speak(p) { return `${p.a} ${OPS[p.op].word} ${p.b}`; }
+
+  // Redraws the whole board from `state`. Call it after ANY change to state.
+  // render(true)  = start over: delete and rebuild every square (new level, new grid size)
+  // render(false) = keep the squares, just update what each one shows
+  function render(rebuild) {
+    const { N, cells } = state;
+
+    if (rebuild) {
+      board.innerHTML = "";
+      // make the CSS grid N columns by N rows
+      board.style.gridTemplateColumns = `repeat(${N}, minmax(0, 1fr))`;
+      board.style.gridTemplateRows = `repeat(${N}, minmax(0, 1fr))`;
+      // one <button> per square; clicking it calls onCell() with its list position
+      for (let i = 0; i < N * N; i++) {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "cell"; b.dataset.i = i;
+        b.addEventListener("click", () => onCell(i));
+        board.appendChild(b);
+      }
+      // the fox, added last so it sits on top of the squares
+      foxEl = document.createElement("div");
+      foxEl.className = "fox";
+      foxEl.innerHTML = svgUse("fox");
+      foxEl.style.transition = "none"; // jump into place without sliding on a new level
+      board.appendChild(foxEl);
+    }
+
+    // Update every square to match its data in state.cells.
+    const btns = board.querySelectorAll(".cell");
+    btns.forEach((b, i) => {
+      const r = Math.floor(i / N), c = i % N, cell = cells[i];
+      const isTent = i === N * N - 1;
+      const near = isNear(r, c);
+      b.className = "cell" + ((r + c) % 2 ? " alt" : ""); // reset classes; checkerboard pattern
+      let html = "", label = `Row ${r + 1}, column ${c + 1}: `; // label is read by screen readers
+
+      if (cell.block) {
+        // BLOCKED: show the tree/bush/rock/log picture; can't be clicked
+        b.classList.add("block"); if (cell.fresh) b.classList.add("fresh");
+        html = svgUse(cell.block); label += cell.block === "bush" ? "bush" : cell.block; b.disabled = true;
+      } else {
+        b.disabled = false;
+        if (cell.visited) {
+          // WALKED: dirt color plus a paw print (except under the fox and on the tent)
+          b.classList.add("trail");
+          if (!isTent && !(state.fox.r === r && state.fox.c === c)) html = svgUse("paw", "paw");
+          label += "walked trail";
+        } else if (cell.problem) {
+          // UNSOLVED: show the problem. --k sets the text size as a share of the square's
+          // width: smaller for longer problems so they fit.
+          // TO CHANGE the text size in squares: 0.26 is the largest it gets; 1.4 controls
+          // how fast it shrinks for long problems.
+          const t = cell.problem.text;
+          const k = Math.min(0.26, 1.4 / t.length);
+          html = `<span class="prob" style="--k:${k.toFixed(3)}">${t}</span>`;
+          label += speak(cell.problem);
+        }
+        // TENT: draw the tent picture, with the problem on top until it's solved
+        if (isTent) { b.classList.add("tent"); html = svgUse("tent", "tent") + (cell.visited ? "" : html); label += isTent ? ", the tent" : ""; }
+        // next to the fox: glow orange
+        if (near) b.classList.add("near");
+      }
+      b.innerHTML = html;
+      b.setAttribute("aria-label", label);
+    });
+    cells.forEach((c) => delete c.fresh); // the drop-in animation should only play once
+
+    placeFox();
+    // turn sliding back on a moment after a rebuild
+    if (rebuild) requestAnimationFrame(() => requestAnimationFrame(() => { foxEl.style.transition = ""; }));
+
+    // Update the header stat boxes and the "Practicing..." line in the side panel.
+    $("sLevel").textContent = state.level;
+    $("sGrid").textContent = `${N}×${N}`;
+    $("sSolved").textContent = state.totalSolved;
+    $("sWrong").textContent = state.wrong;
+    const names = { add: "addition", sub: "subtraction", mul: "multiplication", div: "division" };
+    $("mix").innerHTML = `Practicing <b>${settings.ops.map((o) => names[o]).join(", ")}</b> with up to <b>${settings.digits}</b> digit${settings.digits > 1 ? "s" : ""} per number.`;
+  }
+
+  // Puts the fox over its square. The math: square size = (board width − padding on
+  // both sides − all the gaps) ÷ N. The fox's left edge = padding + column × (square size + gap).
+  // Same for top, using the row.
+  function placeFox() {
+    const { N, fox } = state;
+    const pad = 6, gap = 3; // must match padding and gap on .board in the CSS
+    foxEl.style.width = `calc((100% - ${2 * pad}px - ${(N - 1) * gap}px) / ${N})`;
+    foxEl.style.height = foxEl.style.width;
+    foxEl.style.left = `calc(${pad}px + ${fox.c} * ((100% - ${2 * pad}px - ${(N - 1) * gap}px) / ${N} + ${gap}px))`;
+    foxEl.style.top = `calc(${pad}px + ${fox.r} * ((100% - ${2 * pad}px - ${(N - 1) * gap}px) / ${N} + ${gap}px))`;
+  }
+
+  /* ---------- 4f. Answering a question ---------- */
+
+  // Runs when any square is clicked (or chosen with an arrow key). i = its list position.
+  function onCell(i) {
+    if (busy || overlayOpen()) return; // ignore clicks while a pop-up is open
+    const { N, cells } = state;
+    const r = Math.floor(i / N), c = i % N, cell = cells[i];
+    if (cell.block) return;                     // blocked: do nothing
+    if (!isNear(r, c)) {                        // too far: shake it and explain
+      if (!(state.fox.r === r && state.fox.c === c)) {
+        // remove and re-add the class so the shake replays every click
+        const b = board.children[i]; b.classList.remove("shake"); void b.offsetWidth; b.classList.add("shake");
+        setHint("Too far away", "The fox can only step to a square right next to it: up, down, left or right.");
+      }
+      return;
+    }
+    if (cell.visited) { moveFox(r, c); return; } // walked already: move with no problem
+    openQuestion(r, c);                          // otherwise: ask its question
+  }
+
+  // Changes the side panel's heading and hint text.
+  function setHint(title, text) { $("hintTitle").textContent = title; $("hint").textContent = text; }
+
+  // Shows the question pop-up for square (r, c).
+  function openQuestion(r, c) {
+    pending = { r, c }; // remember which square we're answering
+    const cell = state.cells[r * state.N + c];
+    const isTent = r === state.N - 1 && c === state.N - 1;
+    $("qEyebrow").textContent = isTent ? "Last problem: reach the tent" : "Solve to move";
+    $("qProblem").textContent = cell.problem.text + " = ?";
+    $("qAnswer").value = "";
+    $("qFeedback").textContent = ""; $("qFeedback").className = "feedback";
+    $("qSubmit").disabled = false; $("qAnswer").disabled = false;
+    $("qOverlay").hidden = false;             // show the pop-up
+    setTimeout(() => $("qAnswer").focus(), 30); // put the cursor in the answer box
+  }
+
+  function closeQuestion() { $("qOverlay").hidden = true; pending = null; focusNearCell(); }
+
+  // After a pop-up closes, move keyboard focus back to the board.
+  function focusNearCell() {
+    const btn = board.querySelector(".cell.near");
+    if (btn && document.activeElement && document.activeElement.closest(".overlay")) btn.focus({ preventScroll: true });
+  }
+
+  // Runs when Check (or Enter) is pressed in the question pop-up.
+  $("qForm").addEventListener("submit", (e) => {
+    e.preventDefault(); // stop the browser from reloading the page
+    if (!pending || busy) return;
+    // clean up what was typed: remove spaces and commas ("1,024" → "1024")
+    const raw = $("qAnswer").value.trim().replace(/[,\s]/g, "");
+    // not a whole number? ask again without counting it as wrong
+    if (raw === "" || !/^-?\d+$/.test(raw)) { $("qFeedback").textContent = "Type a whole number, then press Check."; $("qFeedback").className = "feedback bad"; return; }
+    const { r, c } = pending, i = r * state.N + c, cell = state.cells[i];
+    const p = cell.problem;
+    busy = true; $("qSubmit").disabled = true; $("qAnswer").disabled = true;
+
+    if (Number(raw) === p.ans) {
+      // RIGHT: praise, count it, then after 650 ms close the pop-up and move the fox.
+      // TO CHANGE the praise: edit this list.
+      $("qFeedback").textContent = pick(["Correct!", "Nice work!", "You got it!", "Great job!"]);
+      $("qFeedback").className = "feedback good";
+      state.solved++; state.totalSolved++;
+      setTimeout(() => { busy = false; closeQuestion(); moveFox(r, c); }, 650); // TO CHANGE the pause: 650 = milliseconds
+    } else {
+      // WRONG: show the correct answer, then after 1900 ms turn the square into a blocker.
+      const blocker = pick(BLOCKERS);
+      const names = { rock: "A rock rolled onto that square.", log: "A log fell across that square.", tree: "A tree sprouted on that square." };
+      $("qFeedback").textContent = `Not quite. ${p.text} = ${p.ans}. ${names[blocker]}`;
+      $("qFeedback").className = "feedback bad";
+      state.wrong++; state.totalWrong++;
+      // TO CHANGE the pause: 1900 milliseconds = 1.9 seconds to read the correct answer.
+      // (If you want a second try instead of an instant rock, this is the place to add it.)
+      setTimeout(() => {
+        busy = false; closeQuestion();
+        cell.block = blocker; cell.fresh = true; cell.problem = null; // fresh = play the drop-in animation
+        render(false); save();
+        checkBlocked(); // did that rock cut off every route to the tent?
+      }, 1900);
+    }
+  });
+  $("qCancel").addEventListener("click", closeQuestion);
+
+  /* ---------- 4g. Moving and level end ---------- */
+
+  // Moves the fox to (r, c), marks the square walked, and checks for a win.
+  function moveFox(r, c) {
+    const i = r * state.N + c;
+    state.cells[i].visited = true;
+    state.fox = { r, c };
+    foxEl.classList.remove("hop"); void foxEl.offsetWidth; foxEl.classList.add("hop"); // replay the hop
+    render(false); save();
+    if (r === state.N - 1 && c === state.N - 1) { setTimeout(showWin, 450); return; } // reached the tent!
+    setHint("Keep going", "Pick the next glowing square. Look ahead for a route around the trees.");
+    checkBlocked();
+  }
+
+  // If the tent can't be reached any more, end the level. If only one square is
+  // open next to the fox, show a warning in the side panel.
+  function checkBlocked() {
+    const { N, cells, fox } = state;
+    if (!reachable(cells, N, fox, { r: N - 1, c: N - 1 })) {
+      setTimeout(() => showEnd(false), 350);
+    } else if (cells.length) {
+      // gentle warning when only one way forward exists
+      const opts = [[1,0],[-1,0],[0,1],[0,-1]].filter(([dr, dc]) => {
+        const nr = fox.r + dr, nc = fox.c + dc;
+        return nr >= 0 && nc >= 0 && nr < N && nc < N && !cells[nr * N + nc].block;
+      });
+      if (opts.length === 1 && !cells[(fox.r + opts[0][0]) * N + fox.c + opts[0][1]].visited) setHint("Careful!", "Only one square is open next to the fox. Take your time on this one.");
+    }
+  }
+
+  // Stars for a finished level, based on wrong answers.
+  // TO CHANGE: 0 wrong = 3 stars, 1–2 wrong = 2 stars, more = 1 star.
+  function starsFor(w) { return w === 0 ? 3 : w <= 2 ? 2 : 1; }
+
+  function showWin() { showEnd(true); }
+
+  // Fills in and shows the level-end pop-up. won = true (reached the tent) or false (blocked).
+  function showEnd(won) {
+    $("endArt").innerHTML = svgUse(won ? "tent" : "rock");
+    if (won) {
+      const s = starsFor(state.wrong);
+      const who = players[currentId]?.name;
+      $("endTitle").textContent = who ? `Level ${state.level} complete, ${who}!` : `Level ${state.level} complete!`;
+      // three stars: orange for earned, gray for not earned
+      $("endStars").innerHTML = [0, 1, 2].map((k) => `<svg viewBox="0 0 100 100" aria-hidden="true" style="fill:${k < s ? "var(--fox)" : "var(--line)"}"><use href="#spr-star"></use></svg>`).join("");
+      $("endStars").setAttribute("aria-label", `${s} of 3 stars`);
+      $("endText").textContent = `The fox made it home in ${state.solved} problems with ${state.wrong} wrong answer${state.wrong === 1 ? "" : "s"}. Next up: a ${gridSize(state.level + 1)}×${gridSize(state.level + 1)} trail${state.level >= 1 ? " with more twists" : ""}.`;
+      $("endNext").hidden = false;
+      $("endRetry").textContent = "Replay level";
+    } else {
+      $("endTitle").textContent = "The trail is blocked";
+      $("endStars").innerHTML = "";
+      $("endText").textContent = "There's no open path to the tent anymore. Try this level again with a fresh trail.";
+      $("endNext").hidden = true; // can't skip ahead after getting blocked
+      $("endRetry").textContent = "Try again";
+    }
+    $("endOverlay").hidden = false;
+    setTimeout(() => (won ? $("endNext") : $("endRetry")).focus(), 30);
+  }
+
+  // Buttons that start a level. They pass `state` so the running totals carry over.
+  $("endNext").addEventListener("click", () => {      // "Next level"
+    $("endOverlay").hidden = true;
+    newLevel(state.level + 1, state);
+    setHint("New level", "The trail is longer now. Plan a route through the woods.");
+  });
+  $("endRetry").addEventListener("click", () => {     // "Try again" / "Replay level"
+    $("endOverlay").hidden = true;
+    newLevel(state.level, state);
+    setHint("Fresh trail", "Same level, new woods. Good luck!");
+  });
+  $("btnRestart").addEventListener("click", () => {   // "New trail for this level" in the side panel
+    if (busy) return;
+    newLevel(state.level, state);
+    setHint("Fresh trail", "Same level, new woods. Good luck!");
+  });
+
+  // True if any pop-up is showing.
+  function overlayOpen() { return !$("qOverlay").hidden || !$("setOverlay").hidden || !$("endOverlay").hidden || !$("playersOverlay").hidden; }
+
+  /* ---------- 4h. Keyboard controls ----------
+     Arrow keys pick the square in that direction, just like clicking it.
+     Escape closes the question or settings pop-up. */
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!$("qOverlay").hidden && !busy) closeQuestion();
+      else if (!$("setOverlay").hidden) $("setForm").requestSubmit();
+      else if (!$("playersOverlay").hidden && currentId) closePlayers(); // can't close until someone is chosen
+      return;
+    }
+    if (overlayOpen() || busy) return;
+    // [row change, column change] for each arrow key.
+    // TO CHANGE: add WASD keys with entries like  w: [-1, 0], s: [1, 0], a: [0, -1], d: [0, 1]
+    const dir = { ArrowUp: [-1, 0], ArrowDown: [1, 0], ArrowLeft: [0, -1], ArrowRight: [0, 1] }[e.key];
+    if (!dir) return;
+    if (e.target.matches && e.target.matches("input, select, textarea")) return; // don't steal keys from text boxes
+    e.preventDefault(); // stop the page from scrolling
+    const r = state.fox.r + dir[0], c = state.fox.c + dir[1];
+    if (r < 0 || c < 0 || r >= state.N || c >= state.N) return; // off the edge of the board
+    onCell(r * state.N + c);
+  });
+
+  /* ---------- 4i. Settings pop-up ---------- */
+
+  // Links each problem type to its checkbox in the settings pop-up (PART 2e).
+  const opBoxes = { add: $("opAdd"), sub: $("opSub"), mul: $("opMul"), div: $("opDiv") };
+
+  // Settings button: tick the boxes to match the current settings, then show the pop-up.
+  $("btnSettings").addEventListener("click", () => {
+    for (const k in opBoxes) opBoxes[k].checked = settings.ops.includes(k);
+    $("dig" + settings.digits).checked = true;
+    $("opWarn").textContent = ""; $("opWarn").className = "note";
+    $("setOverlay").hidden = false;
+    setTimeout(() => opBoxes.add.focus(), 30);
+  });
+
+  // Don't let the player uncheck the last box (there'd be no problems to make).
+  for (const k in opBoxes) opBoxes[k].addEventListener("change", () => {
+    if (!Object.values(opBoxes).some((b) => b.checked)) {
+      opBoxes[k].checked = true;
+      $("opWarn").textContent = "Keep at least one problem type turned on.";
+      $("opWarn").className = "note warn";
+    } else { $("opWarn").textContent = ""; }
+  });
+
+  // Done: read the boxes and save. If anything changed, give unsolved squares new problems.
+  $("setForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const ops = Object.keys(opBoxes).filter((k) => opBoxes[k].checked);
+    const digits = Number(document.querySelector('input[name="digits"]:checked')?.value || 1);
+    const changed = ops.join() !== settings.ops.join() || digits !== settings.digits;
+    settings = { ops, digits };
+    $("setOverlay").hidden = true;
+    if (changed) { refreshProblems(); render(false); save(); setHint("Settings saved", "Every unsolved square now has a new problem."); }
+    $("btnSettings").focus();
+  });
+
+  // Restart at level 1: keep the chosen settings, wipe this player's progress and totals.
+  $("setReset").addEventListener("click", () => {
+    const ops = Object.keys(opBoxes).filter((k) => opBoxes[k].checked);
+    const digits = Number(document.querySelector('input[name="digits"]:checked')?.value || 1);
+    settings = { ops, digits };
+    $("setOverlay").hidden = true;
+    newLevel(1, null);
+    setHint("Back to level 1", "A fresh start. Get the fox to the tent!");
+  });
+
+  /* ---------- 4j. Players pop-up and switching players ---------- */
+
+  let confirmId = null; // the player whose "Remove?" question is showing in the pop-up
+
+  // Loads a player's saved game and settings and makes her the current player.
+  function loadPlayer(id) {
+    const p = players[id];
+    if (!p) return;
+    currentId = id;
+    store("foxrun.current", id);
+    settings = p.settings ? { ops: [...p.settings.ops], digits: p.settings.digits } : { ops: [...DEFAULT_SETTINGS.ops], digits: DEFAULT_SETTINGS.digits };
+    if (p.state) { state = clone(p.state); render(true); }  // pick up where she left off
+    else newLevel(p.level || 1, p);                         // no game saved: fresh trail at her level
+    renderRoster();
+  }
+
+  // Switches to another player (from the side panel or the pop-up).
+  function switchPlayer(id) {
+    if (busy || !players[id]) return;
+    save(); // save the outgoing player first
+    pending = null; $("qOverlay").hidden = true; $("endOverlay").hidden = true;
+    loadPlayer(id);
+    closePlayers();
+    setHint(`Hi, ${players[id].name}!`, `You're on level ${state.level}. Get the fox to the tent.`);
+  }
+
+  // Adds a new player from the name box. If the name already exists, switches to her instead.
+  function addPlayer(raw) {
+    const name = raw.trim().replace(/\s+/g, " ").slice(0, 20);
+    if (!name) { $("plNote").textContent = "Type a name first."; return; }
+    const id = makeId(name);
+    if (players[id]) { switchPlayer(id); return; }
+    const isFirst = Object.keys(players).length === 0;
+    save();
+    players[id] = { name };
+    currentId = id;
+    if (isFirst) {
+      // The very first player keeps the game already on screen (including any progress
+      // saved before players were added), then the old single-player save is cleared.
+      save();
+      try { localStorage.removeItem("foxrun.state"); localStorage.removeItem("foxrun.settings"); } catch {}
+    } else {
+      settings = { ops: [...DEFAULT_SETTINGS.ops], digits: DEFAULT_SETTINGS.digits };
+      newLevel(1, null); // newLevel() calls save()
+    }
+    $("newName").value = "";
+    closePlayers();
+    setHint(`Welcome, ${name}!`, "Your level and grid size are saved under your name. Check Settings to pick your problem types.");
+  }
+
+  // Removes a player for good, from this device and from the shared store.
+  async function removePlayer(id) {
+    confirmId = null;
+    delete players[id];
+    uploading.delete(id);
+    store("foxrun.players", players);
+    if (id === currentId) { currentId = null; store("foxrun.current", null); }
+    renderRoster();
+    if (db && syncState === "shared") { try { await db.doc("players/" + id).delete(); } catch {} }
+  }
+
+  // Players sorted by name, with the level and grid size to show.
+  function rosterEntries() {
+    return Object.entries(players).map(([id, p]) => {
+      const live = id === currentId && state;
+      const level = live ? state.level : (p.level || 1);
+      const N = live ? state.N : (p.N || gridSize(level));
+      return { id, name: p.name, level, N };
+    }).sort((a, b) => a.name.localeCompare(b.name));
+  }
+
+  // Redraws the player list in the side panel, the header button, and the pop-up if it's open.
+  // Names are set with textContent, never as HTML.
+  function renderRoster() {
+    $("pName").textContent = currentId && players[currentId] ? players[currentId].name : "Choose";
+    const side = $("roster");
+    side.replaceChildren();
+    const list = rosterEntries();
+    if (!list.length) {
+      const p = document.createElement("p"); p.className = "note";
+      p.textContent = "No players yet. Add a name to save progress.";
+      side.append(p);
+    }
+    for (const e of list) {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "pl" + (e.id === currentId ? " on" : "");
+      const n = document.createElement("span"); n.className = "pl-name"; n.textContent = e.name;
+      const m = document.createElement("span"); m.className = "pl-meta"; m.textContent = `Level ${e.level} · ${e.N}×${e.N} grid`;
+      b.append(n, m);
+      if (e.id === currentId) {
+        const t = document.createElement("span"); t.className = "pl-tag"; t.textContent = "Playing";
+        b.append(t); b.setAttribute("aria-current", "true");
+      } else {
+        b.setAttribute("aria-label", `Switch to ${e.name}, level ${e.level}`);
+        b.addEventListener("click", () => switchPlayer(e.id));
+      }
+      side.append(b);
+    }
+    if (!$("playersOverlay").hidden) renderPlayersDialog();
+  }
+
+  // Fills the players pop-up: one row per player with Play and Remove buttons.
+  function renderPlayersDialog() {
+    const box = $("playerList");
+    box.replaceChildren();
+    const list = rosterEntries();
+    $("plTitle").textContent = list.length ? "Who's playing?" : "Who's playing? Add your name";
+    for (const e of list) {
+      const row = document.createElement("div");
+      row.className = "pl-row" + (e.id === currentId ? " on" : "");
+      const who = document.createElement("div"); who.className = "who";
+      const b = document.createElement("b"); b.textContent = e.name;
+      const s = document.createElement("span"); s.textContent = `Level ${e.level} · ${e.N}×${e.N} grid`;
+      who.append(b, s);
+      const acts = document.createElement("div"); acts.className = "acts";
+      const mk = (label, cls, fn, disabled) => {
+        const btn = document.createElement("button"); btn.type = "button"; btn.className = "btn small " + cls;
+        btn.textContent = label; btn.disabled = !!disabled; if (fn) btn.addEventListener("click", fn); return btn;
+      };
+      if (confirmId === e.id) {
+        // the in-page "are you sure?" step (pop-up confirm boxes don't work on this page)
+        s.textContent = `Remove ${e.name} and all her progress?`;
+        acts.append(mk("Yes, remove", "danger", () => removePlayer(e.id)), mk("Keep", "ghost", () => { confirmId = null; renderPlayersDialog(); }));
+      } else {
+        acts.append(
+          e.id === currentId ? mk("Playing", "", null, true) : mk("Play", "fox", () => switchPlayer(e.id)),
+          mk("Remove", "ghost", () => { confirmId = e.id; renderPlayersDialog(); }),
+        );
+      }
+      row.append(who, acts);
+      box.append(row);
+    }
+    $("plClose").hidden = !currentId; // someone must be chosen before closing
+    $("addBtn").disabled = syncState === "loading"; // wait for saved players so names don't clash
+  }
+
+  // The line under the pop-up saying where progress is saved.
+  function renderSync() {
+    const msg = {
+      loading: "Looking for saved players…",
+      shared: "Progress is saved with this game, so it's there on any device that opens it while signed in.",
+      slow: "Saved players are taking a while to load. You can still add a player and play.",
+      local: "Progress is saved in this browser on this device.",
+      readonly: "Couldn't save to the shared game, so progress is saved in this browser on this device.",
+    }[syncState];
+    $("syncNote").textContent = msg;
+    $("addBtn").disabled = syncState === "loading";
+  }
+
+  function openPlayers() {
+    confirmId = null;
+    $("plNote").textContent = "";
+    $("qOverlay").hidden = true; $("setOverlay").hidden = true; pending = null;
+    renderPlayersDialog(); renderSync();
+    $("playersOverlay").hidden = false;
+    setTimeout(() => $("newName").focus(), 30);
+  }
+  function closePlayers() { $("playersOverlay").hidden = true; }
+
+  $("btnPlayer").addEventListener("click", () => { if (!busy) openPlayers(); });
+  $("btnManage").addEventListener("click", () => { if (!busy) openPlayers(); });
+  $("plClose").addEventListener("click", closePlayers);
+  $("addForm").addEventListener("submit", (e) => { e.preventDefault(); addPlayer($("newName").value); });
+
+  /* ---------- 4k. Starting the game ----------
+     1. Load players saved on this device and pick up the last player's game.
+     2. If nobody has been chosen, show any game saved before players existed, and open
+        the players pop-up.
+     3. Connect to the shared store, which may bring in players saved on other devices.
+     TO CHANGE the starting level while testing: in Settings, click "Restart at level 1",
+     then temporarily change newLevel(1, null) in setReset's click handler (section 4i) to newLevel(5, null). */
+  function start(data) {
+    const saved = data?.players || load("foxrun.players");
+    if (saved && typeof saved === "object") {
+      for (const [id, v] of Object.entries(saved)) { const p = cleanProfile(v); if (p && validId(id)) players[id] = p; }
+    }
+    const cid = data?.currentId ?? load("foxrun.current");
+    if (cid && players[cid]) {
+      loadPlayer(cid);
+      if (validState(data?.state)) { state = clone(data.state); render(true); } // live game kept across a page update
+    } else {
+      // older single-player save, from before players were added
+      const s = data?.settings || load("foxrun.settings");
+      if (validSettings(s)) settings = { ops: [...s.ops], digits: s.digits };
+      const st = data?.state || load("foxrun.state");
+      if (validState(st)) { state = clone(st); render(true); } else newLevel(1, null);
+    }
+    renderRoster();
+    if (!currentId) openPlayers();
+    connectCloud();
+  }
+
+  // These lines let the game keep its place when the page is updated while someone is
+  // playing (a feature of the page host). In a normal browser, `window.claude` doesn't exist,
+  // so the last line simply calls start().
+  window.claude?.hot?.snapshot?.(() => ({ settings, state, players, currentId }));
+  const hot = window.claude?.hot;
+  hot?.ready ? hot.ready(start) : start(hot?.data ?? {});
+})();
+</script>
+
+</body>
+</html>
